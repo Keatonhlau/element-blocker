@@ -9,7 +9,7 @@
         "content-script.js"
       ],
       "matches": [
-        "https://canva.com/*"
+        "https://www.canva.com/*"
       ]
     }
   ]
